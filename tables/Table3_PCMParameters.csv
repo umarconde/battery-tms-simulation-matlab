@@ -1,0 +1,4 @@
+PCM,Density_kgm3,HeatCapacity_JkgK,ThermalCond_WmK,LatentHeat_Jkg,MeltingTemp_C
+RT31,760,2000,0.2,165000,28-33 (Modified)
+RT35,770,2000,0.2,160000,32-38
+RT42,760,2000,0.2,165000,38-43

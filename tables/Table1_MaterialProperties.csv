@@ -1,0 +1,5 @@
+Property,Battery,Aluminum,Coolant_50EG,RT35
+Density (kg/m3),2805,2719,1090,770
+Heat Capacity (J/kg.K),1327,871,3250,2000
+Thermal Conductivity (W/m.K),2.6,202.4,0.42,0.2
+Melting Temperature (C),N/A,N/A,N/A,32-38
